@@ -23,4 +23,4 @@ docker run -d --name todo-api -p 8000:8000 todo-api:1.0
 ```
 
 ## 작성자
-jsyang9455
+Por0ri
